@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Game\\hackandslash-latihan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{832648E5-8CA3-DA99-B03B-F73162E2106F}|Assembly-CSharp.csproj|d:\\game\\hackandslash-latihan\\assets\\movementsc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{832648E5-8CA3-DA99-B03B-F73162E2106F}|Assembly-CSharp.csproj|solutionrelative:assets\\movementsc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832648E5-8CA3-DA99-B03B-F73162E2106F}|Assembly-CSharp.csproj|D:\\Game\\hackandslash-latihan\\Assets\\AttackSc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{832648E5-8CA3-DA99-B03B-F73162E2106F}|Assembly-CSharp.csproj|solutionrelative:Assets\\AttackSc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832648E5-8CA3-DA99-B03B-F73162E2106F}|Assembly-CSharp.csproj|D:\\Game\\hackandslash-latihan\\assets\\componentplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{832648E5-8CA3-DA99-B03B-F73162E2106F}|Assembly-CSharp.csproj|solutionrelative:assets\\componentplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComponentPlayer.cs",
+              "DocumentMoniker": "D:\\Game\\hackandslash-latihan\\Assets\\ComponentPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\ComponentPlayer.cs",
+              "ToolTip": "D:\\Game\\hackandslash-latihan\\Assets\\ComponentPlayer.cs",
+              "RelativeToolTip": "Assets\\ComponentPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:33:59.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AttackSc.cs",
+              "DocumentMoniker": "D:\\Game\\hackandslash-latihan\\Assets\\AttackSc.cs",
+              "RelativeDocumentMoniker": "Assets\\AttackSc.cs",
+              "ToolTip": "D:\\Game\\hackandslash-latihan\\Assets\\AttackSc.cs",
+              "RelativeToolTip": "Assets\\AttackSc.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:31:42.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovementSc.cs",
+              "DocumentMoniker": "D:\\Game\\hackandslash-latihan\\Assets\\MovementSc.cs",
+              "RelativeDocumentMoniker": "Assets\\MovementSc.cs",
+              "ToolTip": "D:\\Game\\hackandslash-latihan\\Assets\\MovementSc.cs",
+              "RelativeToolTip": "Assets\\MovementSc.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T10:00:15.325Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
